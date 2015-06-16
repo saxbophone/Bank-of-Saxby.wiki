@@ -1,5 +1,3 @@
 # Welcome to the Bank-of-Saxby wiki!
 
-### Links:
-
-* [Project Specification](SPECIFICATION)
+I will document the project planning, management and usage of this software here.
