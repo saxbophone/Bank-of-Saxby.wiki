@@ -8,6 +8,6 @@ The system must support multiple users with accounts and multiple users should b
 
 The database will be used for storing data about each Bank Account, including `Account Number`, `Owner Name`, `Available Funds`, `PIN Number`, etc... There will also be tables for keeping track of transactions and authentications.
 
-### Additional: &ldquo;Virtual Wallet&rdquo;
+> ### Additional: &ldquo;Virtual Wallet&rdquo;
 
-As an optional extra feature that would be nice to have but which is not essential, I could create a virtual wallet system that would enable users of this ATM program to withdraw cash as cryptographic one-time-use codes that can be shared with peers via email or other means. These codes would be generated for the given monetary amount when a user makes a cash withdrawal and would become invalid as soon as they have been deposited again (to prevent fraud).
+> As an optional extra feature that would be nice to have but which is not essential, I could create a virtual wallet system that would enable users of this ATM program to withdraw cash as cryptographic one-time-use codes that can be shared with peers via email or other means. These codes would be generated for the given monetary amount when a user makes a cash withdrawal and would become invalid as soon as they have been deposited again (to prevent fraud).
